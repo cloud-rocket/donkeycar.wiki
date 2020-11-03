@@ -1,8 +1,11 @@
 Welcome to the donkeycar wiki!
 
-# Interesting materials around the web
+# Cool materials around the web
+
+## Strategy
+
+* https://www.donkeycar.com/updates
 
 ## Data analysis
 
 * https://medium.com/@jasonwu_49390/donkey-car-project-part-2-data-analysis-e9c5ef947c2f
-* https://www.donkeycar.com/updates
