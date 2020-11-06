@@ -17,3 +17,7 @@ Welcome to the donkeycar wiki!
 ## 3rd party integrations
 
 * Mapbox Locate - https://locate.mapbox.com/donkeycar-race
+
+## Other projects
+
+* https://mushr.io/
