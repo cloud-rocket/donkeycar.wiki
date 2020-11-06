@@ -13,3 +13,7 @@ Welcome to the donkeycar wiki!
 ## Code analysis
 
 * https://robocaresslingen.github.io/BookDownDocu/donkeyCarSoftwareAnalysis.html
+
+## 3rd party integrations
+
+* Mapbox Locate - https://locate.mapbox.com/donkeycar-race
