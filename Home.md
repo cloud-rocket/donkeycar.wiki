@@ -18,6 +18,10 @@ Welcome to the donkeycar wiki!
 
 * Mapbox Locate - https://locate.mapbox.com/donkeycar-race
 
+## Events
+
+* https://diyrobocars.com/local-meetup-groups/
+
 ## Other projects
 
 * https://mushr.io/
