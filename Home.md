@@ -21,3 +21,4 @@ Welcome to the donkeycar wiki!
 ## Other projects
 
 * https://mushr.io/
+* https://weeklyrobotics.com/awesome-wr
