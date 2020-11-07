@@ -34,6 +34,7 @@ Welcome to the donkeycar wiki!
 ## Other projects
 
 * https://mushr.io/
+* http://www.barc-project.com/about-1
 * https://weeklyrobotics.com/awesome-wr
 
 ## Control Center projects
