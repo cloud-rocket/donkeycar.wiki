@@ -50,6 +50,7 @@ Welcome to the donkeycar wiki!
 ## RC Extensions
 
 * https://hackaday.com/2018/07/24/simple-rc-to-usb-interface/
+* Adding RC remote
 
 ## Control Center projects
 
