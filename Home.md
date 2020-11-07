@@ -17,6 +17,7 @@ Welcome to the donkeycar wiki!
 ## Simulator
 
 * https://www.hackster.io/wallarug/donkey-car-simulator-with-real-rc-controller-628e77
+* https://flyyufelix.github.io/2018/09/11/donkey-rl-simulation.html
 
 ## 3rd party integrations
 
