@@ -36,6 +36,7 @@ Welcome to the donkeycar wiki!
 
 * https://mushr.io/
 * http://www.barc-project.com/about-1
+* https://github.com/intel-isl/OpenBot
 * https://weeklyrobotics.com/awesome-wr
 
 ## Other frameworks
