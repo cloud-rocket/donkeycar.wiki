@@ -37,6 +37,10 @@ Welcome to the donkeycar wiki!
 * http://www.barc-project.com/about-1
 * https://weeklyrobotics.com/awesome-wr
 
+## RC Extensions
+
+* https://hackaday.com/2018/07/24/simple-rc-to-usb-interface/
+
 ## Control Center projects
 
 * https://github.com/nasa/openmct
