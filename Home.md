@@ -14,6 +14,10 @@ Welcome to the donkeycar wiki!
 
 * https://robocaresslingen.github.io/BookDownDocu/donkeyCarSoftwareAnalysis.html
 
+## Simulator
+
+* https://www.hackster.io/wallarug/donkey-car-simulator-with-real-rc-controller-628e77
+
 ## 3rd party integrations
 
 * Mapbox Locate - https://locate.mapbox.com/donkeycar-race
