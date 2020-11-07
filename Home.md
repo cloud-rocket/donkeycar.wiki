@@ -45,6 +45,7 @@ Welcome to the donkeycar wiki!
 ## Different training environments
 
 * https://www.youtube.com/watch?v=68v_iV-v4yM&feature=youtu.be
+* https://www.youtube.com/watch?v=P9wXApl3hus
 
 ## RC Extensions
 
