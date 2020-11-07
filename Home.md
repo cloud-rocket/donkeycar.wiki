@@ -19,6 +19,10 @@ Welcome to the donkeycar wiki!
 * https://www.hackster.io/wallarug/donkey-car-simulator-with-real-rc-controller-628e77
 * https://flyyufelix.github.io/2018/09/11/donkey-rl-simulation.html
 
+## Customizations
+
+* Follow me - https://medium.com/@jleibund/the-odyssey-building-an-autonomous-follow-me-rover-b9a14f6bf107
+
 ## 3rd party integrations
 
 * Mapbox Locate - https://locate.mapbox.com/donkeycar-race
