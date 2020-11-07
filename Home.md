@@ -31,11 +31,15 @@ Welcome to the donkeycar wiki!
 
 * https://diyrobocars.com/local-meetup-groups/
 
-## Other projects
+## Other self-driving projects
 
 * https://mushr.io/
 * http://www.barc-project.com/about-1
 * https://weeklyrobotics.com/awesome-wr
+
+## Other frameworks
+
+* https://www.ros.org/
 
 ## Different training environments
 
