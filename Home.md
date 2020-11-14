@@ -23,6 +23,7 @@ Welcome to the donkeycar wiki!
 
 * Follow me - https://medium.com/@jleibund/the-odyssey-building-an-autonomous-follow-me-rover-b9a14f6bf107
 * ROS based - https://medium.com/renault-digital/my-lilliputian-diy-robocars-a-stay-at-home-side-project-6e274a20fab
+* with MQTT - https://pythonawesome.com/control-steering-and-throttle-of-a-r-c-car-via-mqtt-with-raspberry-pi-3b/
 
 ## 3rd party integrations
 
